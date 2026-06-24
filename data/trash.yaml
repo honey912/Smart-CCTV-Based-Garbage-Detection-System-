@@ -1,0 +1,32 @@
+# Custom Trash Classification Dataset for YOLO 🚀
+# Format: Ultralytics YOLO Dataset Configuration
+
+# Dataset structure:
+# └── TrashType_Image_Dataset
+#     ├── cardboard
+#     ├── glass
+#     ├── metal
+#     ├── paper
+#     ├── plastic
+#     └── trash
+
+path: ../datasets/trash_dataset  # root dataset directory
+train: images/train  # training images directory
+val: images/val      # validation images directory
+test: images/test    # optional test images directory
+
+# Class names
+names:
+  0: cardboard
+  1: glass
+  2: metal
+  3: paper
+  4: plastic
+  5: trash
+
+# Optional: download script or URL
+download: |
+  from utils.general import download, Path
+
+  # Sample script placeholder
+  print("Download script not provided. Please manually place images in the correct folders.")
